@@ -7,6 +7,7 @@
 [![Compliance](https://img.shields.io/badge/Compliance-Control%20Mapping-10B981)](#-compliance-control-intelligence)
 [![Human Review](https://img.shields.io/badge/Workflow-Human--in--the--Loop-F59E0B)](#-human-review-and-governance)
 
+![](https://github.com/lucylow/ai-agents-Multi-Signal-Compliance-Evidence-Copilot/blob/main/6de5e1ab-f430-4760-b695-7b9fd325b96a.png?raw=true)
 ---
 
 ## 1. Project Overview
